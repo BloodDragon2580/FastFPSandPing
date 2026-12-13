@@ -1,6 +1,6 @@
-## Interface: 120100, 120007, 120005, 120105, 120107
+## Interface: 120100, 120007, 120005, 120105, 120107, 120200
 ## Title:|cffd6266cFast FPS and Ping|r
-## Version: 9.5
+## Version: 9.6
 ## Notes: Displays FPS and Server Ping in a movable frame.
 ## Author: BloodDragon2580
 ## SavedVariables: FastFPSandPingDB
